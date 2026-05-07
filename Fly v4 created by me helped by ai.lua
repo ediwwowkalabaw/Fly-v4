@@ -1,4 +1,3 @@
--- Fly GUI v3 Full Fix - made by meta ai
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
 local UserInputService = game:GetService("UserInputService")
